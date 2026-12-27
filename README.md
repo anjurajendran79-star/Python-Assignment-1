@@ -1,2 +1,66 @@
 # Python-Assignment-1
 String Concatenation, Slicing and Tuples
+
+
+
+
+
+
+
+<img width="476" height="684" alt="image" src="https://github.com/user-attachments/assets/ec57a810-ed92-48ec-af0f-14784a03842f" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="473" height="323" alt="image" src="https://github.com/user-attachments/assets/3777c3e4-2065-4f0e-9b89-384d6f690a0e" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="542" height="374" alt="image" src="https://github.com/user-attachments/assets/23eb1013-2182-459b-9581-337a31830555" />
